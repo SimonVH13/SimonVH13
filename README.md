@@ -60,4 +60,4 @@ Automations, custom tools, and live workflows that ship fast — and stay runnin
 <a href="https://restafuel.com"><img src="https://img.shields.io/badge/Resta-restafuel.com-FF5A36?style=for-the-badge" alt="Resta"/></a>
 <a href="https://lighthouseconsulting.tech"><img src="https://img.shields.io/badge/LightHouse-lighthouseconsulting.tech-2E5BFF?style=for-the-badge" alt="LightHouse"/></a>
 </p>
-<p align="center"><sub>Built in the Netherlands 🇳🇱 · fuelled by decaf (yes, really) and kilometres</sub></p>
+<p align="center"><sub>Built in the Netherlands 🇳🇱 · fuelled by decaf, kilometres, and sheer stubbornness</sub></p>
