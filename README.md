@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/banner.svg" alt="Simon Van Heerden — Building AI systems, Resta and commercial engines" width="100%"/></p>
+<p align="center"><img src="./assets/banner.svg?v=2" alt="Simon Van Heerden — Building AI systems, Resta and commercial engines" width="100%"/></p>
 
 <h3 align="center">Hey, I'm Simon 👋 — building AI-native products, workflows, and commercial engines from the Netherlands.</h3>
 <p align="center">Operator turned builder. I ship things that actually run in production — then go ride my bike. 🚴‍♂️⚡</p>
@@ -60,4 +60,4 @@ Automations, custom tools, and live workflows that ship fast — and stay runnin
 <a href="https://restafuel.com"><img src="https://img.shields.io/badge/Resta-restafuel.com-FF5A36?style=for-the-badge" alt="Resta"/></a>
 <a href="https://lighthouseconsulting.tech"><img src="https://img.shields.io/badge/LightHouse-lighthouseconsulting.tech-2E5BFF?style=for-the-badge" alt="LightHouse"/></a>
 </p>
-<p align="center"><sub>Built in the Netherlands 🇳🇱 · fuelled by coffee and kilometres</sub></p>
+<p align="center"><sub>Built in the Netherlands 🇳🇱 · fuelled by decaf (yes, really) and kilometres</sub></p>
